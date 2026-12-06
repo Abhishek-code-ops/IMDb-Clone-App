@@ -21,8 +21,8 @@ Browse featured titles, explore coming-soon releases, search movies, view detail
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/Abhishek-code-ops/Imdbcloneapp.git
-cd Imdbcloneapp
+git clone https://github.com/Abhishek-code-ops/IMDb-Clone-App.git
+cd IMDb-Clone-App
 
 # 2. Install dependencies
 npm install
